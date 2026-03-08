@@ -1,0 +1,12 @@
+PyQt6
+PyQt6-WebEngine
+SpeechRecognition
+groq
+python-dotenv
+markdown
+langchain
+langchain-community
+fastembed
+faiss-cpu
+pyaudio
+numpy
